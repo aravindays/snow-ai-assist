@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="INSERT_OR_UPDATE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>[
+  {
+    "id": "46f6ede0a9fe198100e10154c34a0c2a",
+    "number": "INC0000030",
+    "ai_enriched_context": "Servicenow access issue due to admin access ristrictions."
+  }
+]</content>
+        <function_name>loadResolvedinc</function_name>
+        <http_method>post</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>MeileSearach [ loadResolvedinc ]</qualified_name>
+        <rest_endpoint>http://34.132.96.106:7700/indexes/resolved_incidents/documents</rest_endpoint>
+        <rest_message display_value="MeileSearach">54b173f08385c3106e79c296feaad379</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-22 07:50:24</sys_created_on>
+        <sys_id>09f1fbf08385c3106e79c296feaad382</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>loadResolvedinc</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>sys_rest_message_fn_09f1fbf08385c3106e79c296feaad382</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-23 03:31:51</sys_updated_on>
+        <use_auth_mid_server/>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+</record_update>
