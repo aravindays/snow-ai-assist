@@ -3,7 +3,7 @@
     <sys_id>1cc0e50b3beb40749209ecb1481e42e9</sys_id>
     <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
     <sys_update_name>sys_declarative_action_assignment_1cc0e50b3beb40749209ecb1481e42e9</sys_update_name>
-    <action>ai-assist-action-def</action>
+    <action>85cdbd795e354a8e9dbb176b0130396d</action>
     <action_attributes>{"source":"/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id={{sysId}}&amp;sysparm_table={{table}}"}</action_attributes>
     <action_name>x_680668_snow_as_0_ai_assistant</action_name>
     <action_type>type</action_type>
@@ -16,7 +16,6 @@
     <icon>robot-outline</icon>
     <label>AI Assistant</label>
     <model>360935e9534723003eddddeeff7b127d</model>
-    <model_field_required>58b056e353232300099addeeff7b12a5,a91975e9534723003eddddeeff7b12e5</model_field_required>
     <order>50</order>
     <specificity>21</specificity>
     <table>incident</table>
