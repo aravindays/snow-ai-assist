@@ -6,11 +6,35 @@
     <action_name>x_680668_snow_as_0_ai_assistant_modal</action_name>
     <active>true</active>
     <client>true</client>
-    <client_script_v2/>
+    <client_script_v2><![CDATA[function onClick(g_form, inputs, outputs, helpers) {
+    var sysId = g_form.getUniqueValue();
+    if (!sysId || sysId === '-1') {
+        g_form.addErrorMessage('Please save the incident first to use AI Assistant.');
+        return;
+    }
+
+    var panelUrl = '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id=' + sysId + '&sysparm_table=incident';
+
+    // Approach 1: Use g_navigation (ServiceNow platform API - available in workspace)
+    if (typeof g_navigation !== 'undefined' && g_navigation.openPopup) {
+        g_navigation.openPopup(panelUrl, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes');
+        return;
+    }
+
+    // Approach 2: Use g_navigation.open for new tab
+    if (typeof g_navigation !== 'undefined' && g_navigation.open) {
+        g_navigation.open(panelUrl, '_blank');
+        return;
+    }
+
+    // Approach 3: Show clickable link in info message as last resort
+    g_form.addInfoMessage('<a href="' + panelUrl + '" target="_blank" style="font-weight:bold;color:#2563eb;text-decoration:underline;">Click here to open AI Assistant</a>');
+}
+]]></client_script_v2>
     <comments/>
     <condition/>
     <form_button>true</form_button>
-    <form_button_v2>false</form_button_v2>
+    <form_button_v2>true</form_button_v2>
     <form_context_menu>false</form_context_menu>
     <form_link>false</form_link>
     <form_menu_button_v2>false</form_menu_button_v2>
@@ -32,23 +56,13 @@
     <overrides/>
     <script><![CDATA[function openAIAssistant() {
     var sysId = g_form.getUniqueValue();
-    if (!sysId || sysId === '-1') {
-        g_form.addInfoMessage('Please save the record first before using AI Assistant.');
-        return;
+    if (!sysId || sysId == '-1') {
+        g_form.addInfoMessage('Please save the record first to use AI Assistant.');
+        return false;
     }
-
     var url = '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id=' + sysId + '&sysparm_table=incident';
-
-    // Use link-click technique - works in sandboxed workspace iframes
-    // where window.open() is blocked and DOM modals are invisible
-    var link = document.createElement('a');
-    link.href = url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.style.display = 'none';
-    document.body.appendChild(link);
-    link.click();
-    setTimeout(function() { link.remove(); }, 100);
+    g_navigation.openPopup(url, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes');
+    return false;
 }
 ]]></script>
     <show_insert>false</show_insert>
