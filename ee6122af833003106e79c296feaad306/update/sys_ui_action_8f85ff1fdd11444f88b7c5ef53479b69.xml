@@ -13,47 +13,31 @@
         return;
     }
 
-    var panelUrl = '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id=' + sysId + '&sysparm_table=incident';
+    var url = '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id=' + sysId + '&sysparm_table=incident';
 
-    // Approach 1: Use g_navigation (ServiceNow platform API - available in workspace)
-    if (typeof g_navigation !== 'undefined' && g_navigation.openPopup) {
-        g_navigation.openPopup(panelUrl, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes');
-        return;
-    }
-
-    // Approach 2: Use g_navigation.open for new tab
-    if (typeof g_navigation !== 'undefined' && g_navigation.open) {
-        g_navigation.open(panelUrl, '_blank');
-        return;
-    }
-
-    // Approach 3: Show clickable link in info message as last resort
-    g_form.addInfoMessage('<a href="' + panelUrl + '" target="_blank" style="font-weight:bold;color:#2563eb;text-decoration:underline;">Click here to open AI Assistant</a>');
+    // In workspace V2 client scripts, window IS available
+    window.open(url, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes,toolbar=no,menubar=no');
 }
 ]]></client_script_v2>
-    <comments/>
-    <condition/>
+    <form_action>true</form_action>
     <form_button>true</form_button>
     <form_button_v2>true</form_button_v2>
     <form_context_menu>false</form_context_menu>
     <form_link>false</form_link>
     <form_menu_button_v2>false</form_menu_button_v2>
     <form_style>primary</form_style>
-    <format_for_configurable_workspace>false</format_for_configurable_workspace>
     <hint>Open AI Assistant - Summarize, Similar Issues, Resolution Notes</hint>
     <isolate_script>false</isolate_script>
+    <list_action>false</list_action>
     <list_banner_button>false</list_banner_button>
     <list_button>false</list_button>
     <list_choice>false</list_choice>
     <list_context_menu>false</list_context_menu>
     <list_link>false</list_link>
     <list_save_with_form_button>false</list_save_with_form_button>
-    <list_style/>
-    <messages/>
     <name>AI Assistant ✨</name>
     <onclick>openAIAssistant();</onclick>
     <order>50</order>
-    <overrides/>
     <script><![CDATA[function openAIAssistant() {
     var sysId = g_form.getUniqueValue();
     if (!sysId || sysId == '-1') {
@@ -61,7 +45,7 @@
         return false;
     }
     var url = '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id=' + sysId + '&sysparm_table=incident';
-    g_navigation.openPopup(url, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes');
+    window.open(url, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes,toolbar=no,menubar=no');
     return false;
 }
 ]]></script>
@@ -70,7 +54,6 @@
     <show_query>false</show_query>
     <show_update>true</show_update>
     <table>incident</table>
-    <ui11_compatible>false</ui11_compatible>
     <ui16_compatible>true</ui16_compatible>
   </sys_ui_action>
 </record_update>
