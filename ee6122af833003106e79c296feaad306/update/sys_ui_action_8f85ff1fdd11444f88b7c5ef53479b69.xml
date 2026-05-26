@@ -13,10 +13,17 @@
         return;
     }
 
-    var url = '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_sys_id=' + sysId + '&sysparm_table=incident';
+    var url = '/x_680668_snow_as_0_ai_summary_ws.do' +
+              '?sysparm_sys_id=' + encodeURIComponent(sysId) +
+              '&sysparm_table=incident';
 
-    // In workspace V2 client scripts, window IS available
-    window.open(url, 'AIAssistant', 'width=960,height=700,resizable=yes,scrollbars=yes,toolbar=no,menubar=no');
+    // g_modal.showFrame is the correct workspace API for opening UI Pages
+    g_modal.showFrame({
+        url: url,
+        title: 'AI Summary',
+        size: 'lg',
+        height: 600
+    });
 }
 ]]></client_script_v2>
     <form_action>true</form_action>
