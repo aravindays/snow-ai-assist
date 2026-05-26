@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config/>
+        <description/>
+        <extension_point display_value="SOW - Sidebar tabs top">728ec88c43fa2110f20fff53e9b8f278</extension_point>
+        <fields/>
+        <icon>ai-sparkle-outline</icon>
+        <interoperable>false</interoperable>
+        <name>Ai assist</name>
+        <optional_parameters/>
+        <order>900</order>
+        <parent_macroponent display_value="UXR Base Experience Shell">76a83a645b122010b913030a1d81c780</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>ai-assist</route_type>
+        <screen_type display_value="Ai assist">f23d63064745831060fcc7f1d16d43ca</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 04:39:25</sys_created_on>
+        <sys_id>f63da7464745831060fcc7f1d16d4345</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Ai assist</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>sys_ux_app_route_f63da7464745831060fcc7f1d16d4345</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 10:56:11</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=f63da7464745831060fcc7f1d16d4345"/>
+</record_update>

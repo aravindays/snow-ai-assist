@@ -20,7 +20,7 @@
         <provider_class/>
         <read_access>true</read_access>
         <scriptable_table>false</scriptable_table>
-        <super_class display_value="Data Lookup Matcher Rules" name="dl_matcher">0c60b24618b632108bb255f46a373a5b</super_class>
+        <super_class display_value="Data Lookup Matcher Rules" name="dl_matcher">170c14acf58403100a22c0b3dfa1513b</super_class>
         <sys_class_name>sys_db_object</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-18 09:24:27</sys_created_on>

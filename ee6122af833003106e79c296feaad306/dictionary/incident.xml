@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="email_client=true,hasWorkflow=true,live_feed=true,all_tables.query_hints=true" audit="true" db_object_id="7a2ad4e4f54403100a22c0b3dfa1517c" extends="task" label="Incident" max_length="40" name="incident" text_index="true" type="collection">
+        <element label="AI summary" max_length="10000" name="x_680668_snow_as_0_u_ai_summary" type="string"/>
+    </element>
+</database>

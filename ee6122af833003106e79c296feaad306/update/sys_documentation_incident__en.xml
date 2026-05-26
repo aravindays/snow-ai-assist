@@ -11,12 +11,11 @@
             <sys_class_name>sys_documentation</sys_class_name>
             <sys_created_by>system</sys_created_by>
             <sys_created_on>2026-02-03 03:46:42</sys_created_on>
-            <sys_id>3e2ad4e4f54403100a22c0b3dfa1517f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>Incident</sys_name>
             <sys_package display_value="Incident" source="com.snc.incident">f62a94e4f54403100a22c0b3dfa151d5</sys_package>
             <sys_policy/>
-            <sys_scope display_value="">ee6122af833003106e79c296feaad306</sys_scope>
+            <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
             <sys_update_name>sys_documentation_incident__en</sys_update_name>
             <sys_updated_by>system</sys_updated_by>
             <sys_updated_on>2026-02-03 03:46:42</sys_updated_on>

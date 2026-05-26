@@ -119,52 +119,10 @@
                 updateResolutionStepsVisibility();
             }
 
-            function parseMarkdownToHtml(text) {
-                var html = String(text || '');
-                
-                // Headers
-                html = html.replace(/^###\s*(.*?)$/gm, '<h3>$1</h3>');
-                html = html.replace(/^##\s*(.*?)$/gm, '<h2>$1</h2>');
-                html = html.replace(/^#\s*(.*?)$/gm, '<h1>$1</h1>');
-                
-                // Bold
-                html = html.replace(/\*\*([\s\S]*?)\*\*/g, '<strong>$1</strong>');
-                html = html.replace(/__([\s\S]*?)__/g, '<strong>$1</strong>');
-                
-                // Italics
-                html = html.replace(/\*([^\*]+?)\*/g, '<em>$1</em>');
-                html = html.replace(/_([^_]+?)_/g, '<em>$1</em>');
-                
-                // Lists
-                html = html.replace(/^\s*[\*\-]\s+(.*?)$/gm, '<li>$1</li>');
-                html = html.replace(/((?:<li>.*?<\/li>\s*)+)/g, '<ul>$1</ul>');
-                
-                // Numbered Lists
-                html = html.replace(/^\s*\d+\.\s+(.*?)$/gm, '<oli>$1</oli>');
-                html = html.replace(/((?:<oli>.*?<\/oli>\s*)+)/g, '<ol>$1</ol>');
-                html = html.replace(/<oli>/g, '<li>').replace(/<\/oli>/g, '</li>');
-
-                // Links
-                html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" class="ai-summary-link">$1</a>');
-
-                // Line breaks (convert remaining 
- to <br/>)
-                html = html.replace(/\n/g, '<br/>');
-                html = html.replace(/(<\/(?:h1|h2|h3|ul|ol|li|p)>)\s*<br\s*\/?>/gi, '$1');
-                html = html.replace(/<br\s*\/?>\s*(<(?:ul|ol|li|h1|h2|h3))/gi, '$1');
-                
-                return html;
-            }
-
             function setSummaryText(text) {
                 var el = byId('ai_summary_body');
                 if (el) {
-                    var rawText = text || getModeCfg().emptyText;
-                    if (rawText === getModeCfg().emptyText || rawText === getModeCfg().loadingText) {
-                        el.innerHTML = rawText;
-                    } else {
-                        el.innerHTML = parseMarkdownToHtml(rawText);
-                    }
+                    el.innerText = text || getModeCfg().emptyText;
                 }
             }
 
@@ -653,14 +611,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-18 08:19:41</sys_created_on>
         <sys_id>99229363833443106e79c296feaad304</sys_id>
-        <sys_mod_count>14</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_name>x_680668_snow_as_0.AISummaryFormatter</sys_name>
         <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
         <sys_policy/>
         <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
         <sys_update_name>sys_ui_script_99229363833443106e79c296feaad304</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-23 05:01:35</sys_updated_on>
+        <sys_updated_on>2026-05-25 08:48:41</sys_updated_on>
         <ui_type>10</ui_type>
         <use_scoped_format>false</use_scoped_format>
     </sys_ui_script>

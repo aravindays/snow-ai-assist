@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Ai assist default">3a3da7464745831060fcc7f1d16d434c</macroponent>
+        <name>iframe_2/now_default/src</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+	 // Adjust this line to match the path you see in the data/preview
+  const sysId =
+    api.data.sowrecordctrl?.sysId?.value ||   // e.g. @data.sowrecordctrl.record.sys_id.value
+    api.context?.props?.sysId;                         // e.g. @context.props.sysId
+
+  if (!sysId) {
+    return '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_table=incident';
+  }
+
+  return '/x_680668_snow_as_0_ai_summary_ws.do'
+    + '?sysparm_sys_id=' + encodeURIComponent(sysId)
+    + '&sysparm_table=incident';
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 06:52:50</sys_created_on>
+        <sys_id>eb26b30a4785831060fcc7f1d16d4330</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>iframe_2/now_default/src</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>sys_ux_client_script_eb26b30a4785831060fcc7f1d16d4330</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 06:52:50</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</application>
+        <file_path/>
+        <instance_id>8ba4786deb10cf10cbbffceacad0cd99</instance_id>
+        <instance_name>dev383356</instance_name>
+        <name>sys_ux_client_script_eb26b30a4785831060fcc7f1d16d4330</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Ai assist default"&gt;3a3da7464745831060fcc7f1d16d434c&lt;/macroponent&gt;&lt;name&gt;iframe_2/now_default/src&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+	 // Adjust this line to match the path you see in the data/preview
+  const sysId =
+    api.data.sowrecordctrl?.sysId?.value ||   // e.g. @data.sowrecordctrl.record.sys_id.value
+    api.context?.props?.sysId;                         // e.g. @context.props.sysId
+
+  if (!sysId) {
+    return '/x_680668_snow_as_0_ai_summary_ws.do?sysparm_table=incident';
+  }
+
+  return '/x_680668_snow_as_0_ai_summary_ws.do'
+    + '?sysparm_sys_id=' + encodeURIComponent(sysId)
+    + '&amp;sysparm_table=incident';
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-26 06:52:50&lt;/sys_created_on&gt;&lt;sys_id&gt;eb26b30a4785831060fcc7f1d16d4330&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;iframe_2/now_default/src&lt;/sys_name&gt;&lt;sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0"&gt;ee6122af833003106e79c296feaad306&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="x_680668_snow_as_0"&gt;ee6122af833003106e79c296feaad306&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_eb26b30a4785831060fcc7f1d16d4330&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-26 06:52:50&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;transform&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1351973545</payload_hash>
+        <record_name>iframe_2/now_default/src</record_name>
+        <reverted_from/>
+        <source>24361b794781031060fcc7f1d16d4312</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 06:52:50</sys_created_on>
+        <sys_id>95cb84164749831060fcc7f1d16d43de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e630ebce20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 06:52:50</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>15cb84163f498310ebb2862d3dbe08dd</update_guid>
+        <update_guid_history>15cb84163f498310ebb2862d3dbe08dd:-1351973545</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 06:58:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>0c94f1379cc242f49f994c4d5ed2dd44</sys_id>
+        <sys_metadata>eb26b30a4785831060fcc7f1d16d4330</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>iframe_2/now_default/src</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_scope_delete display_value="">33f826b9ada0416480d0cf0164123e10</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_eb26b30a4785831060fcc7f1d16d4330</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_eb26b30a4785831060fcc7f1d16d4330">95cb84164749831060fcc7f1d16d43de</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 06:58:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
     <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
-        <dependency display_value="Incident" source="com.snc.incident">b21fa242187632108bb255f46a373ace</dependency>
-        <min_version>1.0.0</min_version>
+        <dependency display_value="Data Lookup and Record Matching Support" source="com.glide.data_lookup">9f0c14acf58403100a22c0b3dfa15118</dependency>
+        <min_version>1.0.6</min_version>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-05-18 14:07:19</sys_created_on>
-        <sys_id>3f7260b383fc43106e79c296feaad3fa</sys_id>
+        <sys_created_on>2026-05-18 09:24:27</sys_created_on>
+        <sys_id>f7b5dfb94781031060fcc7f1d16d43ea</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-18 14:07:19</sys_updated_on>
+        <sys_updated_on>2026-05-18 09:24:27</sys_updated_on>
     </sys_package_dependency_m2m>
 </record_update>
