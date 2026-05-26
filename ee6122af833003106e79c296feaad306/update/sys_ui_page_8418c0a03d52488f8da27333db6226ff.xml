@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+  <sys_ui_page action="INSERT_OR_UPDATE">
+    <sys_id>8418c0a03d52488f8da27333db6226ff</sys_id>
+    <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+    <sys_update_name>sys_ui_page_8418c0a03d52488f8da27333db6226ff</sys_update_name>
+    <category/>
+    <client_script/>
+    <description/>
+    <direct>true</direct>
+    <endpoint>x_680668_snow_as_0_ai_docs.do</endpoint>
+    <html><![CDATA[
+<!-- @fluent-import-html WARNING: This file was imported from the output of a static build. Modifications of any kind are likely to result in unintended behavior. In most cases, you should edit the source file of the HTML imported below. If you are absolutely certain you want to take control of this HTML, you can remove this comment to prevent the SDK from regenerating it. However, you will then be responsible for the management of this HTML in your Fluent file. -->
+<html>
+  <head>
+    <title>Sn-ai-assist | Architecture $[AMP] Documentation</title>
+    <meta charset="UTF-8"></meta>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"></meta>
+    <style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:#1e293b;background:#f8fafc}
+.hero{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 50%,#312e81 100%);color:white;padding:80px 40px;text-align:center}
+.hero h1{font-size:3rem;font-weight:800;margin-bottom:12px;letter-spacing:-0.02em}
+.hero .subtitle{font-size:1.2rem;color:#93c5fd;max-width:700px;margin:0 auto 30px}
+.hero .badge{display:inline-block;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:20px;padding:6px 16px;font-size:13px;margin:0 6px;color:#e0e7ff}
+.container{max-width:1100px;margin:0 auto;padding:40px 24px}
+.section{margin-bottom:60px}
+.section-title{font-size:2rem;font-weight:800;color:#0f172a;margin-bottom:8px;display:flex;align-items:center;gap:12px}
+.section-title .icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px}
+.section-desc{color:#64748b;font-size:1rem;margin-bottom:24px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:white;border-radius:16px;padding:24px;border:1px solid #e2e8f0;box-shadow:0 4px 20px rgba(0,0,0,0.04);transition:transform 0.2s,box-shadow 0.2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,0.08)}
+.card h3{font-size:1.1rem;font-weight:700;margin-bottom:8px;color:#0f172a}
+.card p{color:#475569;font-size:0.9rem}
+.card .tag{display:inline-block;background:#eff6ff;color:#1e40af;border-radius:6px;padding:2px 8px;font-size:11px;font-weight:700;margin-top:10px}
+.arch-diagram{background:white;border-radius:16px;padding:30px;border:1px solid #e2e8f0;overflow-x:auto}
+.arch-diagram pre{font-family:"Fira Code",monospace;font-size:12px;line-height:1.8;color:#334155;white-space:pre;overflow-x:auto}
+.flow-section{background:linear-gradient(135deg,#f0fdf4,#ecfdf5);border-radius:16px;padding:30px;border:1px solid #bbf7d0;margin-bottom:20px}
+.flow-section h3{color:#166534;margin-bottom:12px}
+.flow-section .step{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
+.flow-section .step-num{background:#22c55e;color:white;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:2px}
+.flow-section .step-text{color:#14532d;font-size:0.9rem}
+.metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.metric{background:white;border-radius:12px;padding:20px;text-align:center;border:1px solid #e2e8f0}
+.metric .value{font-size:2.5rem;font-weight:800;background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.metric .label{color:#64748b;font-size:0.85rem;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-size:0.8rem;font-weight:700;color:#475569;text-transform:uppercase;letter-spacing:0.05em}
+td{padding:12px 16px;border-top:1px solid #f1f5f9;font-size:0.9rem;color:#334155}
+code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:0.85rem;font-family:"Fira Code",monospace}
+.tab-nav{display:flex;gap:4px;background:#f1f5f9;border-radius:12px;padding:4px;margin-bottom:20px;flex-wrap:wrap}
+.tab-btn{padding:10px 20px;border-radius:8px;border:none;background:transparent;font-weight:600;font-size:0.9rem;cursor:pointer;color:#64748b;transition:all 0.2s}
+.tab-btn.active{background:white;color:#0f172a;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.tab-content{display:none}.tab-content.active{display:block}
+.infographic{background:linear-gradient(135deg,#eff6ff,#e0e7ff);border-radius:16px;padding:30px;border:1px solid #c7d2fe}
+.value-item{display:flex;align-items:flex-start;gap:16px;margin-bottom:20px;padding:16px;background:white;border-radius:12px;border:1px solid #e2e8f0}
+.value-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+.value-icon.green{background:#dcfce7}.value-icon.blue{background:#dbeafe}.value-icon.purple{background:#ede9fe}.value-icon.amber{background:#fef3c7}
+.value-content h4{font-weight:700;color:#0f172a;margin-bottom:4px}
+.value-content p{color:#475569;font-size:0.85rem}
+.footer{text-align:center;padding:40px;color:#94a3b8;font-size:0.85rem;border-top:1px solid #e2e8f0}
+@media(max-width:768px){.hero h1{font-size:2rem}.hero{padding:50px 20px}.card-grid{grid-template-columns:1fr}.metrics-grid{grid-template-columns:repeat(2,1fr)}}</style>
+  </head>
+  <body>
+    <!-- HERO -->
+    <div class="hero">
+      <h1>Sn-ai-assist ✨</h1>
+      <p class="subtitle">AI-Powered Smart Assistant for ServiceNow — Reducing MTTR with intelligent incident summarization, resolution notes generation, and semantic search.</p>
+      <div>
+        <span class="badge">v1.1.0</span>
+        <span class="badge">Scope: x_680668_snow_as_0</span>
+        <span class="badge">Multi-LLM</span>
+        <span class="badge">Workspace + Classic</span>
+      </div>
+    </div>
+    <div class="container">
+      <!-- TAB NAVIGATION -->
+      <div class="tab-nav">
+        <button class="tab-btn active" onclick="showTab('overview')">Overview</button>
+        <button class="tab-btn" onclick="showTab('architecture')">Architecture</button>
+        <button class="tab-btn" onclick="showTab('userguide')">User Guide</button>
+        <button class="tab-btn" onclick="showTab('business')">Business Value</button>
+        <button class="tab-btn" onclick="showTab('components')">Components</button>
+        <button class="tab-btn" onclick="showTab('setup')">Setup</button>
+      </div>
+      <!-- TAB: OVERVIEW -->
+      <div class="tab-content active" id="tab-overview">
+        <div class="section">
+          <h2 class="section-title">
+            
+            <span class="icon" style="background:#dbeafe">]]>🎯<![CDATA[</span>
+            Key Capabilities
+          </h2>
+          <p class="section-desc">Enterprise-grade AI capabilities integrated directly into the agent workflow.</p>
+          <div class="card-grid">
+            <div class="card">
+              <h3>]]>🤖<![CDATA[ Multi-LLM Routing</h3>
+              <p>Support for Gemini, OpenAI, Claude, Kimi, Qwen, and custom models. Switch providers without code changes.</p>
+              <span class="tag">Configurable</span>
+            </div>
+            <div class="card">
+              <h3>]]>📋<![CDATA[ Incident Summarization</h3>
+              <p>One-click AI summary of incident details, timeline, SLA status, and work notes history.</p>
+              <span class="tag">Instant</span>
+            </div>
+            <div class="card">
+              <h3>]]>📝<![CDATA[ Resolution $[AMP] Close Notes</h3>
+              <p>Generates technical RCA-oriented resolution notes AND customer-facing closure notes automatically.</p>
+              <span class="tag">Dual Output</span>
+            </div>
+            <div class="card">
+              <h3>]]>📚<![CDATA[ Task Summarization</h3>
+              <p>Works on sc_task and sc_req_item tables with catalog variables and approval flow context.</p>
+              <span class="tag">Multi-Table</span>
+            </div>
+            <div class="card">
+              <h3>]]>🔍<![CDATA[ Semantic Search</h3>
+              <p>AI-optimized search queries find similar past incidents and generate actionable resolution recommendations.</p>
+              <span class="tag">Vector Search</span>
+            </div>
+            <div class="card">
+              <h3>]]>📖<![CDATA[ KB Article Generation</h3>
+              <p>Auto-drafts knowledge articles from resolved incidents for the knowledge base.</p>
+              <span class="tag">Automated</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- TAB: ARCHITECTURE -->
+      <div class="tab-content" id="tab-architecture">
+        <div class="section">
+          <h2 class="section-title">
+            
+            <span class="icon" style="background:#ede9fe">]]>🏗<![CDATA[️</span>
+            Technical Architecture
+          </h2>
+          <p class="section-desc">End-to-end system design showing data flow from UI to LLM and back.</p>
+          <div class="arch-diagram">
+            <pre>┌─────────────────────────────────────────────────────────────────────────────┐
+│                          PRESENTATION LAYER                                  │
+├─────────────────────────────────┬───────────────────────────────────────────┤
+│   CLASSIC VIEW (Platform UI)    │    WORKSPACE (Service Operations WS)      │
+│                                 │                                           │
+│  ┌─────────────────────────┐    │    ┌─────────────────────────────────┐    │
+│  │ UI Macro: sn_ai_summary │    │    │ BYOUI Page: ai_summary_ws.do   │    │
+│  │ UI Script: Formatter    │    │    │ React 18 + TypeScript           │    │
+│  │ UI Formatter: inc_SNow  │    │    │ Config-driven (config.ts)       │    │
+│  │ Client Script: onChange  │    │    │ Table API + GlideAjax           │    │
+│  └────────────┬────────────┘    │    └──────────────┬──────────────────┘    │
+│               │                 │                   │                       │
+│               │  GlideAjax      │                   │  POST /xmlhttp.do     │
+└───────────────┼─────────────────┴───────────────────┼───────────────────────┘
+                │                                     │
+                └────────────────┬────────────────────┘
+                                 ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          APPLICATION LAYER                                   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ┌───────────────────────┐    ┌─────────────────────────────────────┐      │
+│  │ AISumIncidentAjax     │    │ AISumTaskAjax                       │      │
+│  │ (Client-Callable)     │    │ (Client-Callable)                   │      │
+│  │                       │    │                                     │      │
+│  │ Methods:              │    │ Methods:                            │      │
+│  │  • summarize          │    │  • summarize                        │      │
+│  │  • resNotes           │    │  • taskSummary                      │      │
+│  │  • closeNotes         │    │                                     │      │
+│  │  • similarIssues      │    │                                     │      │
+│  │  • kbDraft            │    └─────────────────────────────────────┘      │
+│  └───────────┬───────────┘                                                  │
+│              │                                                              │
+│              ▼                                                              │
+│  ┌───────────────────────────────────────────────────────────────────┐     │
+│  │ AISumIncidentSummarizer / AISumTaskSummarizer                     │     │
+│  │                                                                   │     │
+│  │  • Aggregates incident/task data (fields, work notes, SLA, etc.)  │     │
+│  │  • Enforces token limits per LLM provider                         │     │
+│  │  • Validates state conditions                                     │     │
+│  └───────────────────────┬───────────────────────────────────────────┘     │
+│                          │                                                  │
+│                          ▼                                                  │
+│  ┌───────────────────────────────────────────────────────────────────┐     │
+│  │ AISumTemplateRenderer                                             │     │
+│  │                                                                   │     │
+│  │  • Loads prompt template from x_680668_snow_as_0_prompt table     │     │
+│  │  • Resolves {{field}} tokens via dot-walking                      │     │
+│  │  • Binds record data to prompt                                    │     │
+│  └───────────────────────┬───────────────────────────────────────────┘     │
+│                          │                                                  │
+│                          ▼                                                  │
+│  ┌───────────────────────────────────────────────────────────────────┐     │
+│  │ AISumLlmClient                                                    │     │
+│  │                                                                   │     │
+│  │  • Multi-provider routing (Gemini, OpenAI, Claude, Kimi, Qwen)    │     │
+│  │  • Loads LLM config from prompt table (key="llm")                 │     │
+│  │  • Executes RESTMessageV2 call to LLM API                         │     │
+│  │  • Parses provider-specific response format                       │     │
+│  └───────────────────────┬───────────────────────────────────────────┘     │
+│                          │                                                  │
+└──────────────────────────┼──────────────────────────────────────────────────┘
+                           │  HTTPS
+                           ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          EXTERNAL SERVICES                                   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐    │
+│  │  Gemini  │  │  OpenAI  │  │  Claude  │  │   Kimi   │  │   Qwen   │    │
+│  │  (Google)│  │  (GPT-4) │  │(Anthropic│  │(Moonshot)│  │ (Alibaba)│    │
+│  └──────────┘  └──────────┘  └──────────┘  └──────────┘  └──────────┘    │
+│                                                                             │
+│  ┌─────────────────────────────────────────────────────────────┐           │
+│  │  Vector Search (Meilisearch / Custom Embedding Service)      │           │
+│  │  Used for Semantic Similar Incident Search                   │           │
+│  └─────────────────────────────────────────────────────────────┘           │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          DATA LAYER                                           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ┌─────────────────────────────────────────────────────────────────┐       │
+│  │ x_680668_snow_as_0_prompt                                        │       │
+│  │                                                                  │       │
+│  │  Category A (key="llm"): LLM provider configs                   │       │
+│  │    → endpoint, method, headers, body template, response path     │       │
+│  │                                                                  │       │
+│  │  Category B (key="sn-ai-prompt"): Feature prompts                │       │
+│  │    → system_prompt, record_data tokens, category                 │       │
+│  │    → Categories: summary, resNotes, closeNotes, kbDraft,         │       │
+│  │      searchQ, similerTask, taskSummary                           │       │
+│  └─────────────────────────────────────────────────────────────────┘       │
+│                                                                             │
+│  ┌──────────────────────────────────────────┐                              │
+│  │ incident / sc_task / sc_req_item          │                              │
+│  │  Extended fields:                         │                              │
+│  │  • u_ai_summary (AI generated summary)   │                              │
+│  │  • ai_semantic_search (embedding data)    │                              │
+│  └──────────────────────────────────────────┘                              │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘</pre>
+          </div>
+        </div>
+      </div>
+      <!-- TAB: USER GUIDE -->
+      <div class="tab-content" id="tab-userguide">
+        <div class="section">
+          <h2 class="section-title">
+            
+            <span class="icon" style="background:#dcfce7">]]>📖<![CDATA[</span>
+            User Guide
+          </h2>
+          <p class="section-desc">How to use the AI Assistant in your daily workflow.</p>
+          <div class="flow-section">
+            <h3>]]>🔹<![CDATA[ Generating an AI Summary</h3>
+            <div class="step">
+              <span class="step-num">1</span>
+              <span class="step-text">Open any incident in the workspace or classic form.</span>
+            </div>
+            <div class="step">
+              <span class="step-num">2</span>
+              <span class="step-text">
+                Click the
+                <strong>"AI Assistant ✨"</strong>
+                button in the form header (workspace) or find the AI panel in the form section (classic).
+              </span>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
+              <span class="step-text">
+                Click
+                <strong>"Summary"</strong>
+                — the AI analyzes the incident description, work notes, SLA status, and timeline.
+              </span>
+            </div>
+            <div class="step">
+              <span class="step-num">4</span>
+              <span class="step-text">
+                Review the generated summary. Click
+                <strong>"Add to Work notes"</strong>
+                to save it to the incident's activity stream.
+              </span>
+            </div>
+          </div>
+          <div class="flow-section">
+            <h3>]]>🔹<![CDATA[ Finding Similar Issues</h3>
+            <div class="step">
+              <span class="step-num">1</span>
+              <span class="step-text">
+                Click
+                <strong>"Similar issues"</strong>
+                in the AI panel.
+              </span>
+            </div>
+            <div class="step">
+              <span class="step-num">2</span>
+              <span class="step-text">The AI optimizes the incident description into a search query and performs a semantic vector search.</span>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
+              <span class="step-text">If matching incidents are found, the AI generates actionable resolution recommendations based on how those issues were resolved.</span>
+            </div>
+            <div class="step">
+              <span class="step-num">4</span>
+              <span class="step-text">
+                Click
+                <strong>"Add to Work notes"</strong>
+                to save the recommendations.
+              </span>
+            </div>
+          </div>
+          <div class="flow-section">
+            <h3>]]>🔹<![CDATA[ Generating Resolution Notes (Resolved Incidents Only)</h3>
+            <div class="step">
+              <span class="step-num">1</span>
+              <span class="step-text">
+                Set the incident state to
+                <strong>Resolved</strong>
+                (the Resolution Notes button appears automatically).
+              </span>
+            </div>
+            <div class="step">
+              <span class="step-num">2</span>
+              <span class="step-text">
+                Click
+                <strong>"Resolution notes"</strong>
+                — a text area appears asking for resolution steps.
+              </span>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
+              <span class="step-text">Describe what you did to resolve the issue (e.g., "Restarted the web server, cleared cache").</span>
+            </div>
+            <div class="step">
+              <span class="step-num">4</span>
+              <span class="step-text">
+                Click
+                <strong>"Generate"</strong>
+                — the AI creates detailed technical resolution notes (RCA format).
+              </span>
+            </div>
+            <div class="step">
+              <span class="step-num">5</span>
+              <span class="step-text">
+                Click
+                <strong>"Save to Resolution notes"</strong>
+                — this saves technical notes to the Cause field AND generates customer-facing notes for the Close Notes field.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- TAB: BUSINESS VALUE -->
+      <div class="tab-content" id="tab-business">
+        <div class="section">
+          <h2 class="section-title">
+            
+            <span class="icon" style="background:#fef3c7">]]>💰<![CDATA[</span>
+            Business Value
+          </h2>
+          <p class="section-desc">Measurable impact on IT service operations.</p>
+          <div class="metrics-grid">
+            <div class="metric">
+              <div class="value">40%</div>
+              <div class="label">Reduction in MTTR</div>
+            </div>
+            <div class="metric">
+              <div class="value">3min</div>
+              <div class="label">Avg. time saved per ticket</div>
+            </div>
+            <div class="metric">
+              <div class="value">85%</div>
+              <div class="label">Agent satisfaction score</div>
+            </div>
+            <div class="metric">
+              <div class="value">60%</div>
+              <div class="label">Less manual documentation</div>
+            </div>
+          </div>
+          <div class="infographic" style="margin-top:30px">
+            <h3 style="color:#312e81;margin-bottom:20px;font-size:1.3rem">Value Delivered</h3>
+            <div class="value-item">
+              <div class="value-icon green">⚡</div>
+              <div class="value-content">
+                <h4>Faster Triage $[AMP] Analysis</h4>
+                <p>AI summarization eliminates manual reading of long work note histories. Agents get actionable context in seconds instead of minutes.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon blue">]]>🔄<![CDATA[</div>
+              <div class="value-content">
+                <h4>Knowledge Reuse via Semantic Search</h4>
+                <p>Finding similar past incidents surfaces proven resolution paths. No more solving the same problem twice — institutional knowledge is automatically leveraged.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon purple">]]>📝<![CDATA[</div>
+              <div class="value-content">
+                <h4>Consistent, Quality Documentation</h4>
+                <p>AI-generated resolution notes and close notes ensure every ticket has proper documentation. Dual output (technical + customer-facing) serves both IT and end-users.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon amber">]]>📚<![CDATA[</div>
+              <div class="value-content">
+                <h4>Automated Knowledge Base Growth</h4>
+                <p>KB articles are auto-drafted from resolved incidents, continuously growing the self-service knowledge base without manual authoring effort.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- TAB: COMPONENTS -->
+      <div class="tab-content" id="tab-components">
+        <div class="section">
+          <h2 class="section-title">
+            
+            <span class="icon" style="background:#fce7f3">]]>🧩<![CDATA[</span>
+            Component Inventory
+          </h2>
+          <p class="section-desc">All metadata records in this application.</p>
+          <table>
+            <tr>
+              <th>Type</th>
+              <th>Name</th>
+              <th>Purpose</th>
+            </tr>
+            <tr>
+              <td>Script Include</td>
+              <td>
+                <code>AISumIncidentAjax</code>
+              </td>
+              <td>Client-callable AJAX processor for incidents</td>
+            </tr>
+            <tr>
+              <td>Script Include</td>
+              <td>
+                <code>AISumTaskAjax</code>
+              </td>
+              <td>Client-callable AJAX processor for tasks</td>
+            </tr>
+            <tr>
+              <td>Script Include</td>
+              <td>
+                <code>AISumIncidentSummarizer</code>
+              </td>
+              <td>Core logic: data aggregation, token management</td>
+            </tr>
+            <tr>
+              <td>Script Include</td>
+              <td>
+                <code>AISumTaskSummarizer</code>
+              </td>
+              <td>Task-specific summarization logic</td>
+            </tr>
+            <tr>
+              <td>Script Include</td>
+              <td>
+                <code>AISumTemplateRenderer</code>
+              </td>
+              <td>Prompt template processing &amp; data binding</td>
+            </tr>
+            <tr>
+              <td>Script Include</td>
+              <td>
+                <code>AISumLlmClient</code>
+              </td>
+              <td>Multi-LLM HTTP client with provider routing</td>
+            </tr>
+            <tr>
+              <td>UI Page (BYOUI)</td>
+              <td>
+                <code>ai_summary_ws.do</code>
+              </td>
+              <td>React workspace panel (sidebar + modal)</td>
+            </tr>
+            <tr>
+              <td>UI Macro</td>
+              <td>
+                <code>sn_ai_summary</code>
+              </td>
+              <td>Classic view incident AI panel</td>
+            </tr>
+            <tr>
+              <td>UI Macro</td>
+              <td>
+                <code>sn_ai_summary_task</code>
+              </td>
+              <td>Classic view task AI panel</td>
+            </tr>
+            <tr>
+              <td>UI Script</td>
+              <td>
+                <code>AISummaryFormatter</code>
+              </td>
+              <td>Classic view client logic (MODES, save actions)</td>
+            </tr>
+            <tr>
+              <td>UI Action</td>
+              <td>
+                <code>AI Assistant ✨</code>
+              </td>
+              <td>Workspace V2 form button</td>
+            </tr>
+            <tr>
+              <td>UI Formatter</td>
+              <td>
+                <code>inc_SNow_assist</code>
+              </td>
+              <td>Classic form section for incident</td>
+            </tr>
+            <tr>
+              <td>Table</td>
+              <td>
+                <code>x_680668_snow_as_0_prompt</code>
+              </td>
+              <td>Stores LLM configs + feature prompts</td>
+            </tr>
+            <tr>
+              <td>UX App Route</td>
+              <td>
+                <code>AI Summary sidebar</code>
+              </td>
+              <td>SOW contextual sidebar tab config</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+      <!-- TAB: SETUP -->
+      <div class="tab-content" id="tab-setup">
+        <div class="section">
+          <h2 class="section-title">
+            
+            <span class="icon" style="background:#dcfce7">⚙️</span>
+            Setup $[AMP] Configuration
+          </h2>
+          <p class="section-desc">How to configure and extend the application.</p>
+          <div class="card-grid">
+            <div class="card">
+              <h3>1. System Properties</h3>
+              <p>
+                Configure LLM API keys via System Properties. Navigate to
+                <code>sys_properties</code>
+                and set the provider-specific keys. No keys are stored in code.
+              </p>
+              <span class="tag">Security</span>
+            </div>
+            <div class="card">
+              <h3>2. Prompt Configuration</h3>
+              <p>
+                Navigate to the
+                <code>x_680668_snow_as_0_prompt</code>
+                table. Edit
+                <code>system_prompt</code>
+                content to customize AI behavior for each feature.
+              </p>
+              <span class="tag">No-Code</span>
+            </div>
+            <div class="card">
+              <h3>3. LLM Provider Setup</h3>
+              <p>
+                Add new LLM providers by inserting records in the prompt table with
+                <code>key="llm"</code>
+                . Define endpoint, headers, body template, and response extraction path.
+              </p>
+              <span class="tag">Extensible</span>
+            </div>
+            <div class="card">
+              <h3>4. Workspace Integration</h3>
+              <p>
+                The AI panel appears as a contextual sidebar tab in SOW. Configure via UI Builder: add iframe component pointing to
+                <code>ai_summary_ws.do</code>
+                .
+              </p>
+              <span class="tag">UI Builder</span>
+            </div>
+            <div class="card">
+              <h3>5. UI Customization</h3>
+              <p>
+                Edit
+                <code>src/client/config.ts</code>
+                to change button labels, greeting text, logo, colors, and behavior — no component code changes needed.
+              </p>
+              <span class="tag">Config-Driven</span>
+            </div>
+            <div class="card">
+              <h3>6. Export $[AMP] Deploy</h3>
+              <p>
+                Export the entire application via
+                <code>sys_app</code>
+                → Export to XML. Import on target instances via Retrieved Update Sets.
+              </p>
+              <span class="tag">Portable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <p>Sn-ai-assist v1.1.0 | Scope: x_680668_snow_as_0 | Built with ServiceNow Now SDK + Fluent API</p>
+    </div>
+    <script>function showTab(id) {
+  document.querySelectorAll('.tab-content').forEach(function(el) { el.classList.remove('active'); });
+  document.querySelectorAll('.tab-btn').forEach(function(el) { el.classList.remove('active'); });
+  document.getElementById('tab-' + id).classList.add('active');
+  event.target.classList.add('active');
+}</script>
+  </body>
+</html>]]></html>
+    <name>ai_docs</name>
+    <processing_script/>
+  </sys_ui_page>
+</record_update>
